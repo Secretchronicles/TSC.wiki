@@ -1,3 +1,9 @@
+Other build from source info is at https://github.com/Secretchronicles/TSC/blob/devel/INSTALL.md
+
+Note: While it's possible to build TSC at Debian/Ubuntu based distros, where exists all dependencies, at any CPU architecture, there needs to be fast enough CPU, good enough graphics drivers and graphics card, to game be fast enough to be playable. RasPi3 or RasPi4 could maybe work.
+
+# Building .deb packages
+
 ## 1) Download build scripts
 
 ```
